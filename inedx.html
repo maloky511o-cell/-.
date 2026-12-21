@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الحج والضيافة في مكة المكرمة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10302a;--green:#14463b;--deep:#0d2b25;--ground:#eef2ee;--tint:#e1e9e3;--paper:#fbfcfa;--mar:#8a2f3a;--mut:#4a5d56;--rule:#c5d1c9}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:72px}
+body{background:var(--ground);color:var(--ink);font-family:Almarai,'Segoe UI',Tahoma,Arial,sans-serif;font-size:24px;line-height:1.95}
+h1,h2,h3{font-family:Amiri,'Traditional Arabic','Times New Roman',serif;font-weight:700;line-height:1.35}
+img{max-width:100%;height:auto;display:block}
+.nav{position:sticky;top:0;z-index:20;background:var(--deep);display:flex;align-items:center;gap:28px;padding:0 4vw;height:68px;color:#fff}
+.brand{font-family:Amiri,serif;font-weight:700;font-size:26px;color:#fff;text-decoration:none;white-space:nowrap}
+.nav nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav nav a{color:#c9d8d1;text-decoration:none;font-size:18px;padding:8px 12px;white-space:nowrap;border-bottom:2px solid transparent}
+.nav nav a:hover{color:#fff}
+.nav nav a.on{color:#fff;border-color:#fff}
+.progress{position:absolute;bottom:0;right:0;left:0;height:3px}
+.progress i{display:block;height:100%;width:0;background:#fff;float:right}
+.hero{display:flex;flex-direction:column;background:var(--deep);color:#fff}
+.hero-img{order:-1;max-width:560px;width:100%;margin:0 auto}
+.hero-img img{width:100%;height:auto;max-height:340px;object-fit:cover}
+.hero-img figcaption{background:var(--deep);color:#d5e3dc;font-size:18px;padding:8px 20px}
+.hero-text{padding:28px 6vw 36px;display:flex;flex-direction:column;gap:16px}
+.eyebrow{font-size:20px;letter-spacing:.06em;color:#b9cfc6}
+.hero h1{font-size:clamp(52px,6vw,96px);line-height:1.15}
+.sub{font-size:28px;color:#d5e3dc;max-width:30em;line-height:1.8}
+.hero-facts{display:flex;flex-wrap:wrap;gap:12px 36px;border-top:1px solid #ffffff33;padding-top:20px}
+.hero-facts b{display:block;font-family:Amiri,serif;font-size:38px;line-height:1.3}
+.hero-facts span{font-size:18px;color:#b9cfc6}
+.author{border-right:4px solid #fff;padding-right:16px;line-height:1.7}
+.author b{display:block;font-family:Amiri,serif;font-size:34px}
+.author span{font-size:19px;color:#c9d8d1}
+.cta{align-self:flex-start;background:#fff;color:var(--deep);padding:12px 34px;text-decoration:none;font-weight:700;font-size:21px}
+.cta:hover{background:#d9e6df}
+.sec{padding:40px 0}
+.sec.tint{background:var(--tint)}
+.col{max-width:50rem;margin:0 auto;padding:0 24px}
+.col p{margin-bottom:1.1em}
+.wide{max-width:80rem;margin:28px auto;padding:0 24px}
+.kicker{font-size:19px;font-weight:800;color:var(--mar);letter-spacing:.08em;margin-bottom:6px!important}
+.kicker.light{color:#e8c9ce}
+h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:16px}
+h3{font-size:36px;margin:28px 0 10px;display:flex;gap:14px;align-items:baseline}
+.num{font-family:Amiri,serif;color:var(--mar);font-size:36px}
+.lead{font-size:30px;font-weight:700;line-height:1.9}
+.band{background:var(--green);color:#fff;padding:40px 0}
+.band-in{max-width:80rem;margin:0 auto;padding:0 24px}
+.band h2.light{color:#fff}
+.timeline{list-style:none;padding:0;display:grid;grid-template-columns:1fr;margin:24px 6px 0 0;border-right:2px solid #ffffff55}
+.timeline li{position:relative;padding:0 18px 8px 0}
+.timeline li::before{content:"";position:absolute;top:10px;right:-9px;width:14px;height:14px;border-radius:50%;background:var(--green);border:2px solid #fff}
+.timeline li.on::before{background:#fff}
+.timeline button{all:unset;cursor:pointer;display:block;padding:0 12px 12px;color:#cfe0d8;line-height:1.6}
+.timeline button b{display:block;font-family:Amiri,serif;font-size:27px;color:#fff}
+.timeline button span{font-size:18px}
+.timeline li.on button{color:#fff}
+.tl-note{margin-top:12px;max-width:44rem;color:#e8f0ec;font-size:23px;border-right:3px solid #fff;padding-right:16px}
+.split,.docfeature,.doc,.shift,.trio{display:grid;grid-template-columns:1fr;gap:28px}
+figcaption{font-size:18px;color:var(--mut);line-height:1.6;padding-top:8px}
+.photo,.doc-fig,.trio figure{max-width:520px;margin-inline:auto;width:100%}
+.photo img,.doc-fig img,.trio img,.doc-img img{width:100%;height:auto;object-fit:contain}
+.split h3{margin-top:0}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.def{background:var(--paper);padding:16px 20px;border-top:3px solid var(--green)}
+.def b{font-family:Amiri,serif;font-size:32px;display:block;line-height:1.4}
+.def p{font-size:20px;line-height:1.8;margin:0!important;color:var(--mut)}
+.chip{display:inline-block;background:var(--mar);color:#fff;font-size:18px;padding:0 14px;margin-bottom:10px!important;line-height:1.9}
+.zoom{all:unset;cursor:zoom-in;display:block;width:100%;margin-inline:auto}
+.zoom img{width:100%;box-shadow:0 1px 0 var(--rule),0 12px 30px -14px #0d2b2566}
+.zoom:focus-visible{outline:3px solid var(--mar);outline-offset:3px}
+.hint{font-size:18px;color:var(--mut)}
+blockquote{font-family:Amiri,serif;font-size:32px;line-height:1.8;border-right:4px solid var(--mar);padding:4px 22px;margin:28px 0}
+.docs{display:flex;flex-direction:column;gap:36px}
+.doc-img{background:var(--tint);padding:12px;max-width:520px;width:100%;margin-inline:auto}
+.doc .year{font-family:Amiri,serif;font-size:72px;line-height:1;color:var(--mar)}
+.doc h3{margin:6px 0 12px;font-size:36px;display:block}
+.sig{background:var(--paper);padding:12px 18px;border-right:3px solid var(--green);font-size:21px;line-height:1.9}
+.src{font-size:19px;color:var(--green);font-weight:700}
+.mini{all:unset;display:inline-block;margin-right:18px;font-size:19px;font-weight:700;color:var(--mar);cursor:pointer;border-bottom:1px solid var(--mar);width:auto}
+.summary{font-family:Amiri,serif;font-size:32px;line-height:1.8;background:var(--green);color:#fff;padding:28px 32px;margin-top:20px}
+.stage{background:var(--paper);padding:32px;border-top:4px solid var(--rule)}
+.stage.dark{background:var(--deep);color:#fff;border-color:var(--mar)}
+.stage .year{font-family:Amiri,serif;font-size:38px;font-weight:700;line-height:1.4;margin-bottom:6px}
+.stage p:last-child{margin:0}
+.arrow{font-size:44px;color:var(--mar);transform:rotate(-90deg);justify-self:center}
+.refs ol{padding-right:1.4em}
+.refs li{margin-bottom:.4em;font-size:22px;line-height:1.9}
+.web{font-size:19px;margin-top:24px;color:var(--mut)}
+.web a{color:var(--green)}
+.foot{background:var(--deep);color:#d5e3dc;text-align:center;padding:20px;font-size:19px}
+.lb{position:fixed;inset:0;background:#071915f2;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 20px 20px;gap:12px}
+.lb[hidden]{display:none}
+.lb img{max-height:78vh;max-width:96vw;object-fit:contain}
+.lb p{color:#dbe8e2;font-size:21px;text-align:center;max-width:46rem;line-height:1.7}
+.lb-x{all:unset;position:absolute;top:10px;left:20px;color:#fff;font-size:44px;cursor:pointer;line-height:1;padding:6px 12px}
+@media(max-width:860px){
+body{font-size:20px}
+.nav{gap:12px}.brand{font-size:18px}
+.hero-text{padding:28px 24px 36px}
+.duo{grid-template-columns:1fr}
+h3{font-size:25px}.doc .year{font-size:56px}
+.arrow{font-size:36px}
+}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top">الحج والضيافة</a>
+  <nav id="toc">
+    <a href="#intro">المقدمة</a>
+    <a href="#m1">المبحث الأول</a>
+    <a href="#m2">المبحث الثاني</a>
+    <a href="#m3">الوثائق</a>
+    <a href="#m4">التحول</a>
+    <a href="#end">الخاتمة</a>
+    <a href="#refs">المصادر</a>
+  </nav>
+  <div class="progress"><i id="bar"></i></div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">دراسة تاريخية وثائقية</p>
+    <h1>الحج والضيافة<br>في مكة المكرمة</h1>
+    <p class="sub">مظاهر الرفادة والسقاية وتطور خدمة الحجاج في عهد الملك عبدالعزيز</p>
+    <div class="hero-facts">
+      <div><b>٣</b><span>وثائق رسمية محللة</span></div>
+      <div><b>١٣٤٣–١٣٦٠هـ</b><span>الإطار الزمني للوثائق</span></div>
+      <div><b>٤</b><span>مباحث</span></div>
+    </div>
+    <div class="author"><span>إعداد الطالب</span><b>عبد الملك عبد الرحمن المقيرن</b><span>شعبة B001</span></div>
+    <a class="cta" href="#intro">ابدأ القراءة</a>
+  </div>
+  <figure class="hero-img">
+    <img src="images/hero.jpg" alt="الملك عبدالعزيز يمشي في رواق الحرم المكي وحوله مرافقوه">
+    <figcaption>الملك عبدالعزيز في رحاب الحرم المكي</figcaption>
+  </figure>
+</section>
+
+<main>
+<section class="sec" id="intro">
+  <div class="col">
+    <p class="kicker">المقدمة</p>
+    <h2>ضيافة ارتبطت بتاريخ المكان</h2>
+    <p class="lead">ارتبط الحج منذ القدم بمظاهر اجتماعية وإنسانية عديدة، كان من أبرزها الضيافة وإكرام الحجاج.</p>
+    <p>فقد شكّلت مكة المكرمة مركزاً دينياً يقصده المسلمون من مختلف أنحاء العالم لأداء مناسك الحج، الأمر الذي جعل استقبال الحجاج وتوفير احتياجاتهم من الطعام والماء والمأوى من الأعمال المهمة التي ارتبطت بتاريخ المدينة وسكانها. ولم تكن الضيافة في مكة المكرمة مجرد عادة اجتماعية، بل تحولت إلى ممارسة تاريخية ذات أبعاد دينية وإنسانية، ظهرت في السقاية والرفادة، واستمرت بأشكال مختلفة عبر العصور الإسلامية. وقد أسهم أهل مكة والأسر المعروفة فيها، إلى جانب الأوقاف والجهات المسؤولة، في تقديم الخدمات للحجاج وتيسير رحلتهم.</p>
+    <p>ومع قيام الدولة السعودية في عهد الملك عبدالعزيز، شهدت خدمات الحج اهتماماً بتنظيم شؤون الحجاج والمحافظة على سلامتهم، وتوفير الخدمات الصحية والمائية والأمنية لهم. وقد حفظت الوثائق الرسمية والمراسلات التاريخية جوانب من هذه الجهود، مما يجعلها مصدراً مهماً لدراسة تطور الضيافة وخدمة ضيوف الرحمن.</p>
+    <p>ومن هنا يتناول هذا البحث الضيافة بوصفها ظاهرة تاريخية ارتبطت بالحج في مكة المكرمة، من خلال دراسة جذورها المتمثلة في السقاية والرفادة، ثم تتبع تطورها في عهد الملك عبدالعزيز، بالاعتماد على المصادر التاريخية والوثائق المنشورة.</p>
+  </div>
+</section>
+
+<section class="band" aria-label="خط زمني">
+  <div class="band-in">
+    <p class="kicker light">رحلة عبر الزمن</p>
+    <h2 class="light">من السقاية والرفادة إلى الخدمة المنظمة</h2>
+    <ol class="timeline" id="timeline">
+      <li><button data-t="0"><b>قصي بن كلاب</b><span>تنظيم السقاية والرفادة</span></button></li>
+      <li><button data-t="1"><b>هاشم وعبدالمطلب</b><span>استمرار الخدمة في قريش</span></button></li>
+      <li><button data-t="2"><b>١٣٤٣هـ</b><span>دخول الملك عبدالعزيز مكة</span></button></li>
+      <li><button data-t="3"><b>١٣٥١هـ</b><span>خطاب حماية الحجاج</span></button></li>
+      <li><button data-t="4"><b>١٣٥٣هـ</b><span>تطعيم الحجاج</span></button></li>
+      <li><button data-t="5"><b>١٣٦٠هـ</b><span>برقية توزيع نفقة الحج</span></button></li>
+    </ol>
+    <p class="tl-note" id="tlnote" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="sec" id="m1">
+  <div class="col">
+    <p class="kicker">المبحث الأول</p>
+    <h2>الضيافة بوصفها ظاهرة تاريخية في خدمة الحجاج</h2>
+    <h3><span class="num">١</span>مفهوم الضيافة في تاريخ الحج</h3>
+    <p>تُعد الضيافة من القيم الاجتماعية التي ارتبطت بالمجتمع العربي والإسلامي، وقد اكتسبت في مكة المكرمة أهمية خاصة بسبب مكانتها الدينية واستقبالها أعداداً من الحجاج القادمين من مناطق مختلفة.</p>
+    <p>وتمثلت الضيافة في استقبال الحجاج وإكرامهم، وتوفير الطعام والشراب والمساعدة لهم، وتقديم ما يحتاجون إليه خلال إقامتهم ورحلتهم. وقد ارتبطت هذه الممارسات بقيم الكرم والتكافل والتعاون، وأصبحت جزءاً من تاريخ مكة المكرمة الاجتماعي.</p>
+    <p>ومع مرور الزمن، لم تعد الضيافة مقتصرة على المبادرات الفردية، بل ظهرت لها صور متعددة، منها الأعمال المرتبطة بالسقاية والرفادة، والأوقاف المخصصة لخدمة الحجاج، ثم تطورت لتشمل الخدمات المنظمة التي تقدمها الجهات المسؤولة عن الحج.</p>
+  </div>
+
+  <div class="wide split">
+    <figure class="photo"><img src="images/saqqa.jpg" alt="سقّاء يحمل قربة الماء على كتفه"><figcaption>سقّاء يحمل قربة الماء — صورة تاريخية</figcaption></figure>
+    <div>
+      <h3><span class="num">٢</span>السقاية والرفادة: الجذور التاريخية للضيافة</h3>
+      <div class="duo">
+        <div class="def"><b>السقاية</b><p>توفير الماء للحجاج وسقيهم، وارتبطت بشكل خاص ببئر زمزم لما لها من مكانة دينية وتاريخية.</p></div>
+        <div class="def"><b>الرفادة</b><p>إطعام الحجاج وتوفير الطعام لهم، وعُرفت بوصفها من الأعمال المرتبطة بخدمة زوار البيت الحرام.</p></div>
+      </div>
+      <p>وتشير المصادر التاريخية إلى ارتباط تنظيم هذه الأعمال بقصي بن كلاب، ثم انتقال مسؤولياتها بين بطون قريش، كما ارتبطت أخبار السقاية والرفادة بهاشم بن عبد مناف وعبدالمطلب.</p>
+      <p>وتوضح هذه الممارسات أن ضيافة الحجاج كانت عملاً منظماً له مكانته في المجتمع المكي، ولم تكن مجرد تصرفات عابرة، بل ارتبطت بمسؤوليات اجتماعية وتاريخية.</p>
+    </div>
+  </div>
+
+  <div class="col">
+    <h3><span class="num">٣</span>دور أهل مكة في ضيافة الحجاج</h3>
+    <p>كان لأهل مكة دور بارز في استقبال الحجاج وإكرامهم، حيث ارتبطت الضيافة بتوفير المياه والطعام ومساعدة القادمين إلى المدينة، كما أسهمت الأسر المكية والأوقاف في استمرار بعض مظاهر الخدمة.</p>
+    <p>وكانت هذه الممارسات تعكس مكانة الحجاج باعتبارهم ضيوف بيت الله الحرام، وتبرز قيم التعاون والتكافل بين أفراد المجتمع.</p>
+  </div>
+  <div class="wide trio">
+    <figure><img src="images/zamzam.jpg" alt="تقديم ماء زمزم للحجاج أمام أروقة الحرم"><figcaption>تقديم ماء زمزم للحجاج في رحاب الحرم</figcaption></figure>
+    <figure><img src="images/qubba.jpg" alt="قبة زمزم داخل المسجد الحرام"><figcaption>القبة التي كانت تحيط ببئر زمزم</figcaption></figure>
+    <figure><img src="images/haram.jpg" alt="منظر قديم للمسجد الحرام والمطاف"><figcaption>منظر تاريخي لساحة المسجد الحرام</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec tint" id="m2">
+  <div class="col">
+    <p class="kicker">المبحث الثاني</p>
+    <h2>الضيافة وخدمة الحجاج في عهد الملك عبدالعزيز</h2>
+    <h3><span class="num">١</span>تطور الاهتمام بخدمة الحجاج</h3>
+    <p>مع دخول الملك عبدالعزيز مكة المكرمة عام ١٣٤٣هـ، بدأت مرحلة جديدة في تنظيم شؤون الحج ضمن إطار الدولة السعودية.</p>
+    <p>وقد ارتبط الاهتمام بالحجاج بتوفير الأمن وتنظيم الخدمات والمحافظة على سلامتهم، إلى جانب العناية بالاحتياجات الصحية والمائية وتسهيل تنقلهم. وشملت هذه الجهود الاهتمام بسلامة الحجاج القادمين من مناطق مختلفة، ومتابعة أوضاعهم خلال الرحلة، وهو ما تعكسه مجموعة من الوثائق والمراسلات الرسمية التي تناولت شؤون الحج.</p>
+  </div>
+
+  <div class="wide docfeature">
+    <figure class="doc-fig">
+      <button class="zoom" data-src="images/doc-1343.jpg" data-cap="رسالة عام ١٣٤٣هـ: بعثها الملك عبدالعزيز بن عبدالرحمن الفيصل إلى صالح بن عبدالواحد لإرسال الطبيب محمود حمدي لإجراء الفحص على الحجاج"><img src="images/doc-1343.jpg" alt="رسالة عام 1343هـ لإرسال طبيب لفحص الحجاج"></button>
+      <figcaption>١٣٤٣هـ — رسالة لإرسال الطبيب محمود حمدي لفحص الحجاج</figcaption>
+    </figure>
+    <div>
+      <p class="chip">شاهد من ١٣٤٣هـ</p>
+      <p>تُظهر رسالة بعثها الملك عبدالعزيز إلى صالح بن عبدالواحد لإرسال الطبيب محمود حمدي لإجراء الفحص على الحجاج أن العناية بصحة القادمين كانت حاضرة منذ السنة الأولى لدخول مكة.</p>
+      <p class="hint">اضغط على صورة الوثيقة لتكبيرها.</p>
+    </div>
+  </div>
+
+  <div class="col">
+    <h3><span class="num">٢</span>حماية الحجاج وتوفير احتياجاتهم</h3>
+    <p>من مظاهر الاهتمام بالحجاج ما ورد في وثيقة تاريخية تعود إلى عام ١٣٥١هـ، تتعلق بخطاب من نائب رئيس الديوان الملكي إلى الأمير فيصل بن عبدالعزيز، يتضمن توجيهاً بعدم السماح لبعض الحجاج بالسفر مشياً إلى المدينة المنورة؛ خوفاً عليهم من العطش والجوع والإجهاد وحرارة الجو.</p>
+    <p>وتكشف هذه الوثيقة عن اهتمام الجهات المسؤولة بسلامة الحجاج وعدم تعرضهم للمخاطر أثناء تنقلهم بين المدن المقدسة.</p>
+    <blockquote>ويمكن اعتبار هذه الوثيقة دليلاً على تطور مفهوم الضيافة؛ إذ لم تعد تقتصر على تقديم الطعام والماء، بل أصبحت تشمل حماية الحاج وتوفير الظروف التي تساعده على أداء مناسكه والتنقل بأمان.</blockquote>
+    <h3><span class="num">٣</span>الرعاية الصحية للحجاج</h3>
+    <p>ومن الوثائق التي توضح تطور الخدمات المقدمة للحجاج وثيقة تعود إلى عام ١٣٥٣هـ، تتعلق بتقديم التطعيمات اللازمة للحجاج القادمين عن طريق البر.</p>
+    <p>وتكشف هذه الوثيقة عن الاهتمام بالجانب الصحي والوقائي، وحرص الجهات المسؤولة على حماية الحجاج من الأمراض والأوبئة. ويظهر من ذلك أن مفهوم خدمة الحجاج أصبح يشمل الرعاية الصحية، إلى جانب الجوانب التقليدية للضيافة المتمثلة في السقاية والإطعام والاستقبال.</p>
+    <h3><span class="num">٤</span>التكافل الاجتماعي ومساعدة الراغبين في الحج</h3>
+    <p>ومن الشواهد التاريخية المهمة برقية تعود إلى عام ١٣٦٠هـ، كتبها الأمير عبدالله الفيصل في الرابع من ذي القعدة، وتتعلق باعتذار الملك عبدالعزيز عن الحج في ذلك العام وتوجيهه بتوزيع نفقة الحج على الفقراء والراغبين في أداء الفريضة.</p>
+    <p>وتبرز هذه الوثيقة جانباً اجتماعياً وإنسانياً مرتبطاً بخدمة الناس ومساعدتهم على أداء الحج، كما توضح ارتباط مفهوم الضيافة والتكافل بالعناية بالفئات المحتاجة.</p>
+  </div>
+</section>
+
+<section class="sec" id="m3">
+  <div class="col">
+    <p class="kicker">المبحث الثالث</p>
+    <h2>الوثائق التاريخية ودورها في توثيق الضيافة وخدمة الحجاج</h2>
+    <p>تُعد الوثائق التاريخية من أهم الأدلة التي تساعد الباحث على فهم الأحداث الماضية، فهي تقدم معلومات موثقة عن القرارات والمراسلات والإجراءات التي اتخذتها الجهات المسؤولة. وفي موضوع الحج والضيافة، يمكن الاستفادة من الوثائق الرسمية لإظهار تطور الخدمات المقدمة للحجاج، وربط المعلومات التاريخية بالأدلة المكتوبة.</p>
+    <p><b>ومن أبرز الوثائق التي يمكن توظيفها في هذا البحث:</b></p>
+  </div>
+
+  <div class="wide docs">
+    <article class="doc">
+      <div class="doc-img">
+        <button class="zoom" data-src="https://www.alyaum.com/uploads/images/2020/08/02/thumbs/350x350/863910.jpg" data-cap="خطاب حماية الحجاج — ١٣٥١هـ (المصدر: صحيفة اليوم)"><img id="img1351" src="https://www.alyaum.com/uploads/images/2020/08/02/thumbs/350x350/863910.jpg" alt="خطاب حماية الحجاج عام 1351هـ" referrerpolicy="no-referrer"></button>
+      </div>
+      <div>
+        <p class="year">١٣٥١هـ</p>
+        <h3>الوثيقة الأولى: خطاب حماية الحجاج</h3>
+        <p>تتناول هذه الوثيقة حماية الحجاج من العطش والجوع والإجهاد أثناء التنقل، وتبرز اهتمام الدولة بسلامتهم.</p>
+        <p class="sig"><b>دلالتها التاريخية:</b> توضح أن خدمة الحجاج شملت توفير الحماية والاهتمام باحتياجاتهم الأساسية.</p>
+        <a class="src" target="_blank" rel="noopener" href="https://www.alyaum.com/articles/6269023/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D8%AA%D8%B8%D9%87%D8%B1-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A8%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC%D9%8A%D8%AC">مصدر الوثيقة: صحيفة اليوم ↗</a>
+      </div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-img">
+        <button class="zoom" data-src="images/doc-1353.jpg" data-cap="وثيقة التطعيمات الصحية ١٣٥٣هـ، وإلى جانبها الشهادة الدولية للتلقيح والتطعيم"><img src="images/doc-1353.jpg" alt="وثيقة التطعيمات وشهادة التلقيح الدولية"></button>
+      </div>
+      <div>
+        <p class="year">١٣٥٣هـ</p>
+        <h3>الوثيقة الثانية: وثيقة التطعيمات الصحية</h3>
+        <p>تتناول هذه الوثيقة توجيهات متعلقة بتوفير التطعيمات للحجاج القادمين عن طريق البر.</p>
+        <p class="sig"><b>دلالتها التاريخية:</b> توضح انتقال خدمات الحج إلى الاهتمام بالرعاية الصحية والوقاية: التطعيم، والحماية من الجوع والعطش.</p>
+        <a class="src" target="_blank" rel="noopener" href="https://www.spa.gov.sa/1147331">مصدر الوثيقة: وكالة الأنباء السعودية ↗</a>
+      </div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-img">
+        <button class="zoom" data-src="images/doc-1360.jpg" data-cap="برقية الأمير عبدالله الفيصل عام ١٣٦٠هـ بتوزيع مصاريف حج الملك على الفقراء والمساكين"><img src="images/doc-1360.jpg" alt="برقية توزيع مصاريف الحج عام 1360هـ"></button>
+      </div>
+      <div>
+        <p class="year">١٣٦٠هـ</p>
+        <h3>الوثيقة الثالثة: برقية توزيع نفقات الحج</h3>
+        <p>تتناول هذه البرقية توجيه الملك عبدالعزيز بتوزيع نفقة الحج على الفقراء والراغبين في أداء الفريضة.</p>
+        <p class="sig"><b>دلالتها التاريخية:</b> تبرز الجانب الاجتماعي والتكافلي في خدمة المجتمع والحجاج.</p>
+        <a class="src" target="_blank" rel="noopener" href="https://www.spa.gov.sa/1147331">مصدر الوثيقة: وكالة الأنباء السعودية ↗</a>
+      </div>
+    </article>
+  </div>
+
+  <div class="col">
+    <div class="summary">وتكشف الوثائق الثلاث عن جوانب مختلفة من تطور الضيافة؛ من توفير الماء والغذاء والحماية، إلى الاهتمام بالصحة والمساعدة الاجتماعية.</div>
+  </div>
+</section>
+
+<section class="sec tint" id="m4">
+  <div class="col">
+    <p class="kicker">المبحث الرابع</p>
+    <h2>التحول التاريخي في مفهوم الضيافة</h2>
+    <p>من خلال دراسة السقاية والرفادة والوثائق المتعلقة بخدمة الحجاج في عهد الملك عبدالعزيز، يمكن ملاحظة أن مفهوم الضيافة مر بمراحل متعددة.</p>
+  </div>
+  <div class="wide shift">
+    <div class="stage">
+      <p class="year">المراحل المبكرة</p>
+      <p>توفير الماء والطعام للحجاج، واستقبالهم وإكرامهم، وكانت مرتبطة بمسؤوليات اجتماعية عُرفت في مكة المكرمة.</p>
+    </div>
+    <div class="arrow" aria-hidden="true">←</div>
+    <div class="stage dark">
+      <p class="year">عهد الملك عبدالعزيز</p>
+      <p>اتسعت مظاهر الخدمة لتشمل تنظيم شؤون الحجاج والاهتمام بأمنهم وصحتهم وسلامتهم، وتقديم المساعدة للمحتاجين منهم.</p>
+    </div>
+  </div>
+  <div class="col">
+    <p>وهذا التحول لا يعني اختفاء مظاهر الضيافة التقليدية، بل يعكس امتدادها وتطورها لتأخذ أشكالاً أكثر تنظيماً، مع استمرار القيم الأساسية المتمثلة في <b>الكرم والإكرام والتكافل</b>.</p>
+  </div>
+</section>
+
+<section class="sec" id="end">
+  <div class="col">
+    <p class="kicker">الخاتمة</p>
+    <h2>ما انتهى إليه البحث</h2>
+    <p>يتضح من خلال هذا البحث أن الضيافة كانت من المظاهر التاريخية المهمة المرتبطة بالحج في مكة المكرمة، فقد ظهرت في السقاية والرفادة، اللتين مثلتا صورتين أساسيتين من صور خدمة الحجاج وإكرامهم.</p>
+    <p>كما أظهرت الوثائق التاريخية المتعلقة بعهد الملك عبدالعزيز تطور مفهوم خدمة الحجاج، حيث امتد الاهتمام ليشمل سلامتهم أثناء التنقل، والرعاية الصحية، والمساعدة الاجتماعية.</p>
+    <p>وقد ساعدت الوثائق والمصادر التاريخية على توثيق هذه الجهود وإبراز العلاقة بين الحج والضيافة، مما يؤكد أهمية دراسة الوثائق التاريخية بوصفها مصدراً لفهم تطور الخدمات والممارسات الاجتماعية في مكة المكرمة.</p>
+  </div>
+</section>
+
+<section class="sec refs" id="refs">
+  <div class="col">
+    <p class="kicker">المصادر والمراجع</p>
+    <ol>
+      <li>الأزرقي، أبو الوليد محمد بن عبدالله، <i>أخبار مكة وما جاء فيها من الآثار</i>.</li>
+      <li>ابن هشام، عبدالملك، <i>السيرة النبوية</i>.</li>
+      <li>الطبري، محمد بن جرير، <i>تاريخ الرسل والملوك</i>.</li>
+      <li>دارة الملك عبدالعزيز، الوثائق والمراسلات التاريخية المتعلقة بالحج في عهد الملك عبدالعزيز.</li>
+      <li>المركز الوطني للوثائق والمحفوظات، الوثائق التاريخية المتعلقة بخدمات الحجاج.</li>
+      <li>مكتبة الملك عبدالعزيز العامة، المجموعات التاريخية المتعلقة بالحج والحرمين الشريفين.</li>
+      <li>موسوعة المملكة العربية السعودية، الموضوعات المتعلقة بالحج وخدمات الحجاج في العهد السعودي.</li>
+    </ol>
+    <p class="web">روابط الوثائق: <a target="_blank" rel="noopener" href="https://www.spa.gov.sa/1147331">وكالة الأنباء السعودية</a> · <a target="_blank" rel="noopener" href="https://www.alyaum.com/articles/6269023/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D8%AA%D8%B8%D9%87%D8%B1-%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A8%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AD%D8%AC%D9%8A%D8%AC">صحيفة اليوم</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">الحج والضيافة في مكة المكرمة · دراسة تاريخية وثائقية · إعداد: عبد الملك عبد الرحمن المقيرن · شعبة B001</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" id="lbx" aria-label="إغلاق">×</button>
+  <img id="lbimg" alt="">
+  <p id="lbcap"></p>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const links=$$('#toc a'),secs=links.map(a=>$(a.getAttribute('href')));
+function onScroll(){
+  const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);
+  $('#bar').style.width=(p*100)+'%';
+  let cur=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<140)cur=i});
+  links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  if(cur>=0&&cur!==window._c){window._c=cur;const n=$('#toc'),a=links[cur];n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.clientWidth/2;}
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const notes=[
+ 'قصي بن كلاب هو الذي ارتبط به تنظيم السقاية والرفادة في مكة، ثم انتقلت مسؤولياتها بين بطون قريش.',
+ 'ارتبطت أخبار السقاية والرفادة بهاشم بن عبد مناف وعبدالمطلب، وبقيت الضيافة عملاً منظماً له مكانته.',
+ 'دخل الملك عبدالعزيز مكة المكرمة عام ١٣٤٣هـ وبدأت مرحلة جديدة في تنظيم شؤون الحج ضمن إطار الدولة.',
+ 'خطاب إلى الأمير فيصل بعدم السماح لبعض الحجاج بالسفر مشياً إلى المدينة؛ خوفاً عليهم من العطش والجوع والإجهاد.',
+ 'وثيقة تتعلق بتقديم التطعيمات اللازمة للحجاج القادمين عن طريق البر: حماية صحية ووقائية.',
+ 'برقية الأمير عبدالله الفيصل بتوزيع نفقة حج الملك على الفقراء والراغبين في أداء الفريضة.'];
+function tl(i){$$('#timeline li').forEach((l,k)=>l.classList.toggle('on',k===i));$('#tlnote').textContent=notes[i]}
+$$('#timeline button').forEach(b=>b.onclick=()=>tl(+b.dataset.t));tl(2);
+const lb=$('#lb');
+function close(){lb.hidden=true}
+$$('.zoom').forEach(b=>b.addEventListener('click',()=>{$('#lbimg').src=b.dataset.src;$('#lbimg').alt=b.dataset.cap;$('#lbcap').textContent=b.dataset.cap;lb.hidden=false}));
+lb.onclick=e=>{if(e.target!==$('#lbimg'))close()};
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#img1351').addEventListener('error',e=>{
+  e.target.closest('.doc-img').innerHTML='<p style="text-align:center;padding:40px 12px;color:#4a5d56">تعذّر تحميل صورة الوثيقة؛ يمكن الاطلاع عليها من رابط المصدر.</p>';
+});
+</script>
+</body>
+</html>
